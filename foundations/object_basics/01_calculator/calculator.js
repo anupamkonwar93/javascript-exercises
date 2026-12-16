@@ -1,20 +1,35 @@
-const add = function() {
+const add = function(a,b) {
+  return a + b ;
 	
 };
 
-const subtract = function() {
+const subtract = function(a,b) 
+  {
+	return a - b ;
+};
+
+const sum = function(arr) {
+ const sumRed = arr.reduce((total, nums) => {
+  return total + nums ;
+ }, 0
+
+ );
+  return sumRed ;
 	
 };
 
-const sum = function() {
-	
+const multiply = function(arr) {
+  const mulRed = arr.reduce((total, nums) => {
+  return total * nums ;
+ }, 0
+
+ );
+  return mulRed ;
+
 };
 
-const multiply = function() {
-
-};
-
-const power = function() {
+const power = function(a , b) {
+  return a ** b ;
 	
 };
 
