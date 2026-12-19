@@ -21,7 +21,7 @@ const sum = function(arr) {
 const multiply = function(arr) {
   const mulRed = arr.reduce((total, nums) => {
   return total * nums ;
- }, 0
+ }, 1
 
  );
   return mulRed ;
@@ -33,7 +33,12 @@ const power = function(a , b) {
 	
 };
 
-const factorial = function() {
+const factorial = function(n) {
+  let product = 1;
+  for (let i = n; i > 0; i--) {
+    product *= i;
+  }
+  return product;
 	
 };
 
