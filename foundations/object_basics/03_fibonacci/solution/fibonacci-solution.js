@@ -17,6 +17,7 @@ const fibonacci = function(count) {
     return firstPrev;
 };
 
+
 // Another way to do it is by using an iterative approach with an array containing two values, 0 and 1.
 // const fib = [0, 1];
 // for (let i = 2; i <= count; i++) {

@@ -10,3 +10,4 @@ fibonacci(6); // returns 8
 ```
 
 If given 0, a negative number, `NaN`, or not a number type at all, the function should return `"OOPS"`, i.e. only proceed with positive numbers.
+
